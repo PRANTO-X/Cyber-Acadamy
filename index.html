@@ -3,479 +3,485 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Elite Coaching Center - Transform Your Future</title>
+    <title>CYBER ACADEMY - Neural Enhancement Learning Protocol</title>
+    
+    <!-- Preconnect to external resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- External Libraries -->
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-        }
-        .animate-on-scroll {
-            opacity: 0;
-            transform: translateY(50px);
-            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-        .animate-on-scroll.animated {
-            opacity: 1;
-            transform: translateY(0);
-        }
-        .hero-gradient {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-        }
-        .card-hover {
-            transition: all 0.3s ease;
-        }
-        .card-hover:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-        }
-        .smooth-scroll {
-            scroll-behavior: smooth;
-        }
-    </style>
-</head>
-<body class="smooth-scroll">
-    <!-- Navigation -->
-    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-16">
-                <div class="flex-shrink-0">
-                    <h1 class="text-2xl font-bold text-gray-800">Elite Coaching</h1>
-                </div>
-                <div class="hidden md:block">
-                    <div class="ml-10 flex items-baseline space-x-4">
-                        <a href="#home" class="text-gray-800 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
-                        <a href="#about" class="text-gray-600 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">About</a>
-                        <a href="#services" class="text-gray-600 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Services</a>
-                        <a href="#courses" class="text-gray-600 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Courses</a>
-                        <a href="#testimonials" class="text-gray-600 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Testimonials</a>
-                        <a href="#contact" class="text-gray-600 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Contact</a>
-                    </div>
-                </div>
-                <!-- Mobile menu button -->
-                <div class="md:hidden">
-                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-gray-800 focus:outline-none">
-                        <i class="fas fa-bars text-xl"></i>
-                    </button>
-                </div>
-            </div>
-            <!-- Mobile menu -->
-            <div id="mobile-menu" class="hidden md:hidden">
-                <div class="px-2 pt-2 pb-3 space-y-1">
-                    <a href="#home" class="text-gray-800 block px-3 py-2 rounded-md text-base font-medium">Home</a>
-                    <a href="#about" class="text-gray-600 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium">About</a>
-                    <a href="#services" class="text-gray-600 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium">Services</a>
-                    <a href="#courses" class="text-gray-600 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium">Courses</a>
-                    <a href="#testimonials" class="text-gray-600 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium">Testimonials</a>
-                    <a href="#contact" class="text-gray-600 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium">Contact</a>
-                </div>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero-gradient min-h-screen flex items-center justify-center text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <div class="animate-on-scroll">
-                <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
-                    Transform Your Future with
-                    <span class="text-yellow-300">Expert Coaching</span>
-                </h1>
-                <p class="text-xl md:text-2xl mb-8 text-gray-100 max-w-3xl mx-auto">
-                    Unlock your potential with personalized coaching programs designed to help you achieve academic excellence and career success
-                </p>
-                <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <button class="bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold py-4 px-8 rounded-lg transition-all duration-300 transform hover:scale-105">
-                        Start Your Journey
-                    </button>
-                    <button class="border-2 border-white hover:bg-white hover:text-gray-900 text-white font-bold py-4 px-8 rounded-lg transition-all duration-300">
-                        Learn More
-                    </button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Features Section -->
-    <section id="features" class="py-20 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 animate-on-scroll">Why Choose Elite Coaching?</h2>
-                <p class="text-xl text-gray-600 max-w-3xl mx-auto animate-on-scroll">We provide comprehensive coaching solutions that adapt to your learning style and goals</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="bg-white p-8 rounded-xl shadow-lg card-hover animate-on-scroll">
-                    <div class="text-blue-600 text-4xl mb-4">
-                        <i class="fas fa-user-graduate"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Expert Instructors</h3>
-                    <p class="text-gray-600">Learn from industry professionals with years of experience and proven track records in their fields</p>
-                </div>
-                <div class="bg-white p-8 rounded-xl shadow-lg card-hover animate-on-scroll">
-                    <div class="text-green-600 text-4xl mb-4">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Personalized Learning</h3>
-                    <p class="text-gray-600">Customized study plans and one-on-one attention to ensure maximum learning efficiency</p>
-                </div>
-                <div class="bg-white p-8 rounded-xl shadow-lg card-hover animate-on-scroll">
-                    <div class="text-purple-600 text-4xl mb-4">
-                        <i class="fas fa-trophy"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Proven Results</h3>
-                    <p class="text-gray-600">95% of our students achieve their target goals within the expected timeframe</p>
-                </div>
-                <div class="bg-white p-8 rounded-xl shadow-lg card-hover animate-on-scroll">
-                    <div class="text-red-600 text-4xl mb-4">
-                        <i class="fas fa-clock"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Flexible Scheduling</h3>
-                    <p class="text-gray-600">Choose from morning, evening, or weekend batches that fit your lifestyle</p>
-                </div>
-                <div class="bg-white p-8 rounded-xl shadow-lg card-hover animate-on-scroll">
-                    <div class="text-indigo-600 text-4xl mb-4">
-                        <i class="fas fa-laptop"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Modern Technology</h3>
-                    <p class="text-gray-600">Interactive digital learning platforms and cutting-edge teaching methodologies</p>
-                </div>
-                <div class="bg-white p-8 rounded-xl shadow-lg card-hover animate-on-scroll">
-                    <div class="text-orange-600 text-4xl mb-4">
-                        <i class="fas fa-handshake"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Career Support</h3>
-                    <p class="text-gray-600">Comprehensive career guidance and placement assistance for all our students</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Courses Preview Section -->
-    <section id="courses" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 animate-on-scroll">Popular Courses</h2>
-                <p class="text-xl text-gray-600 max-w-3xl mx-auto animate-on-scroll">Discover our most sought-after programs designed to accelerate your success</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="bg-gradient-to-br from-blue-50 to-indigo-100 p-8 rounded-xl card-hover animate-on-scroll">
-                    <div class="text-blue-600 text-3xl mb-4">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Programming Fundamentals</h3>
-                    <p class="text-gray-600 mb-6">Master the basics of programming with hands-on projects and real-world applications</p>
-                    <div class="flex items-center justify-between">
-                        <span class="text-2xl font-bold text-blue-600">$299</span>
-                        <span class="text-sm text-gray-500">3 months</span>
-                    </div>
-                </div>
-                <div class="bg-gradient-to-br from-green-50 to-emerald-100 p-8 rounded-xl card-hover animate-on-scroll">
-                    <div class="text-green-600 text-3xl mb-4">
-                        <i class="fas fa-calculator"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Advanced Mathematics</h3>
-                    <p class="text-gray-600 mb-6">Comprehensive math coaching for competitive exams and academic excellence</p>
-                    <div class="flex items-center justify-between">
-                        <span class="text-2xl font-bold text-green-600">$199</span>
-                        <span class="text-sm text-gray-500">4 months</span>
-                    </div>
-                </div>
-                <div class="bg-gradient-to-br from-purple-50 to-violet-100 p-8 rounded-xl card-hover animate-on-scroll">
-                    <div class="text-purple-600 text-3xl mb-4">
-                        <i class="fas fa-language"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold text-gray-900 mb-4">English Proficiency</h3>
-                    <p class="text-gray-600 mb-6">Improve your English skills for academic and professional success</p>
-                    <div class="flex items-center justify-between">
-                        <span class="text-2xl font-bold text-purple-600">$149</span>
-                        <span class="text-sm text-gray-500">2 months</span>
-                    </div>
-                </div>
-            </div>
-            <div class="text-center mt-12">
-                <button class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg transition-all duration-300 transform hover:scale-105 animate-on-scroll">
-                    View All Courses
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials Section -->
-    <section id="testimonials" class="py-20 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 animate-on-scroll">Student Success Stories</h2>
-                <p class="text-xl text-gray-600 max-w-3xl mx-auto animate-on-scroll">Hear from our students who have transformed their lives through our coaching programs</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="bg-white p-8 rounded-xl shadow-lg card-hover animate-on-scroll">
-                    <div class="flex items-center mb-4">
-                        <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold">
-                            S
-                        </div>
-                        <div class="ml-4">
-                            <h4 class="font-semibold text-gray-900">Sarah Johnson</h4>
-                            <p class="text-gray-600 text-sm">Software Developer</p>
-                        </div>
-                    </div>
-                    <p class="text-gray-600 mb-4">"The programming course completely changed my career path. The instructors were amazing and the hands-on approach made learning enjoyable."</p>
-                    <div class="flex text-yellow-400">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-                </div>
-                <div class="bg-white p-8 rounded-xl shadow-lg card-hover animate-on-scroll">
-                    <div class="flex items-center mb-4">
-                        <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center text-white font-bold">
-                            M
-                        </div>
-                        <div class="ml-4">
-                            <h4 class="font-semibold text-gray-900">Michael Chen</h4>
-                            <p class="text-gray-600 text-sm">Engineering Student</p>
-                        </div>
-                    </div>
-                    <p class="text-gray-600 mb-4">"Thanks to the math coaching, I aced my engineering entrance exam. The personalized attention made all the difference."</p>
-                    <div class="flex text-yellow-400">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-                </div>
-                <div class="bg-white p-8 rounded-xl shadow-lg card-hover animate-on-scroll">
-                    <div class="flex items-center mb-4">
-                        <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center text-white font-bold">
-                            E
-                        </div>
-                        <div class="ml-4">
-                            <h4 class="font-semibold text-gray-900">Emily Rodriguez</h4>
-                            <p class="text-gray-600 text-sm">Marketing Manager</p>
-                        </div>
-                    </div>
-                    <p class="text-gray-600 mb-4">"The English proficiency course boosted my confidence in professional communication. Highly recommend to everyone!"</p>
-                    <div class="flex text-yellow-400">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 animate-on-scroll">Get in Touch</h2>
-                <p class="text-xl text-gray-600 max-w-3xl mx-auto animate-on-scroll">Ready to start your learning journey? Contact us today for a free consultation</p>
-            </div>
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                <div class="animate-on-scroll">
-                    <h3 class="text-2xl font-semibold text-gray-900 mb-6">Contact Information</h3>
-                    <div class="space-y-4">
-                        <div class="flex items-center">
-                            <div class="text-blue-600 text-xl w-8">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <span class="text-gray-600 ml-3">123 Education Street, Learning City, LC 12345</span>
-                        </div>
-                        <div class="flex items-center">
-                            <div class="text-blue-600 text-xl w-8">
-                                <i class="fas fa-phone"></i>
-                            </div>
-                            <span class="text-gray-600 ml-3">+1 (555) 123-4567</span>
-                        </div>
-                        <div class="flex items-center">
-                            <div class="text-blue-600 text-xl w-8">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <span class="text-gray-600 ml-3">info@elitecoaching.com</span>
-                        </div>
-                        <div class="flex items-center">
-                            <div class="text-blue-600 text-xl w-8">
-                                <i class="fas fa-clock"></i>
-                            </div>
-                            <span class="text-gray-600 ml-3">Mon - Sat: 9:00 AM - 8:00 PM</span>
-                        </div>
-                    </div>
-                    <div class="mt-8">
-                        <h4 class="text-lg font-semibold text-gray-900 mb-4">Follow Us</h4>
-                        <div class="flex space-x-4">
-                            <a href="#" class="text-blue-600 hover:text-blue-800 text-2xl transition-colors">
-                                <i class="fab fa-facebook"></i>
-                            </a>
-                            <a href="#" class="text-blue-400 hover:text-blue-600 text-2xl transition-colors">
-                                <i class="fab fa-twitter"></i>
-                            </a>
-                            <a href="#" class="text-blue-700 hover:text-blue-900 text-2xl transition-colors">
-                                <i class="fab fa-linkedin"></i>
-                            </a>
-                            <a href="#" class="text-red-600 hover:text-red-800 text-2xl transition-colors">
-                                <i class="fab fa-youtube"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="animate-on-scroll">
-                    <form class="bg-gray-50 p-8 rounded-xl">
-                        <h3 class="text-2xl font-semibold text-gray-900 mb-6">Send us a Message</h3>
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
-                            <input type="text" placeholder="First Name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
-                            <input type="text" placeholder="Last Name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
-                        </div>
-                        <div class="mb-4">
-                            <input type="email" placeholder="Email Address" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
-                        </div>
-                        <div class="mb-4">
-                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
-                                <option>Select a Course</option>
-                                <option>Programming Fundamentals</option>
-                                <option>Advanced Mathematics</option>
-                                <option>English Proficiency</option>
-                                <option>General Inquiry</option>
-                            </select>
-                        </div>
-                        <div class="mb-6">
-                            <textarea rows="4" placeholder="Your Message" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
-                        </div>
-                        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105">
-                            Send Message
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-gray-900 text-white py-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-                <div>
-                    <h3 class="text-xl font-bold mb-4">Elite Coaching</h3>
-                    <p class="text-gray-400">Transforming lives through quality education and personalized coaching programs.</p>
-                </div>
-                <div>
-                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
-                    <ul class="space-y-2 text-gray-400">
-                        <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
-                        <li><a href="#about" class="hover:text-white transition-colors">About</a></li>
-                        <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
-                        <li><a href="#courses" class="hover:text-white transition-colors">Courses</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="text-lg font-semibold mb-4">Support</h4>
-                    <ul class="space-y-2 text-gray-400">
-                        <li><a href="#" class="hover:text-white transition-colors">Help Center</a></li>
-                        <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
-                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
-                        <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="text-lg font-semibold mb-4">Newsletter</h4>
-                    <p class="text-gray-400 mb-4">Stay updated with our latest courses and offers.</p>
-                    <div class="flex">
-                        <input type="email" placeholder="Your email" class="flex-1 px-4 py-2 bg-gray-800 text-white rounded-l-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
-                        <button class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-r-lg transition-colors">
-                            <i class="fas fa-paper-plane"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-                <p>&copy; 2025 Elite Coaching Center. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    
+    <!-- Tailwind Config -->
     <script>
-        // Mobile menu toggle
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-
-        // Smooth scroll animation that triggers on every scroll
-        function animateOnScroll() {
-            const elements = document.querySelectorAll('.animate-on-scroll');
-            
-            elements.forEach(element => {
-                const elementRect = element.getBoundingClientRect();
-                const elementTop = elementRect.top;
-                const elementBottom = elementRect.bottom;
-                const windowHeight = window.innerHeight;
-                
-                // Check if element is in viewport
-                if (elementTop < windowHeight * 0.8 && elementBottom > windowHeight * 0.2) {
-                    element.classList.add('animated');
-                } else {
-                    // Remove animated class when element is out of viewport to re-trigger animation
-                    element.classList.remove('animated');
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'cyber': ['Orbitron', 'monospace'],
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'cyber-dark': '#0b0f1a',
+                        'cyber-blue': '#00e5ff',
+                        'cyber-purple': '#7c3aed',
+                        'cyber-pink': '#ff2d95',
+                    }
                 }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cyber-dark text-white font-inter overflow-x-hidden">
+    
+    <!-- Animated Background -->
+    <div class="cyber-grid"></div>
+    
+    <!-- Header Container -->
+    <div id="header-container"></div>
+    
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+            <!-- Animated Circuit Background -->
+            <div class="absolute inset-0 opacity-20">
+                <div class="circuit-bg w-full h-full"></div>
+            </div>
+            
+            <!-- Floating Particles -->
+            <div class="absolute inset-0">
+                <div class="floating absolute top-20 left-10 w-2 h-2 bg-cyber-blue rounded-full opacity-60"></div>
+                <div class="floating absolute top-40 right-20 w-1 h-1 bg-cyber-pink rounded-full opacity-40" style="animation-delay: 1s;"></div>
+                <div class="floating absolute bottom-32 left-1/4 w-3 h-3 bg-cyber-purple rounded-full opacity-50" style="animation-delay: 2s;"></div>
+                <div class="floating absolute top-1/2 right-10 w-2 h-2 bg-cyber-blue rounded-full opacity-70" style="animation-delay: 3s;"></div>
+            </div>
+            
+            <!-- Hero Content -->
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center z-10">
+                <div data-animate="glitch-text" class="mb-8">
+                    <h1 class="text-4xl md:text-7xl font-cyber font-black mb-6 leading-tight">
+                        CYBER <span class="holo-text">ACADEMY</span>
+                    </h1>
+                    <div class="text-xl md:text-2xl text-gray-300 mb-2 font-mono">
+                        <span data-animate="typewriter" data-text="// NEURAL_ENHANCEMENT_PROTOCOL_ACTIVATED" data-speed="50"></span>
+                    </div>
+                </div>
+                
+                <div data-animate="fade-up" class="mb-12">
+                    <p class="text-lg md:text-2xl text-gray-300 max-w-4xl mx-auto leading-relaxed">
+                        Transcend conventional learning barriers through advanced neural enhancement technologies. 
+                        Our quantum-powered educational matrix delivers knowledge directly to your cognitive core.
+                    </p>
+                </div>
+                
+                <div data-animate="stagger" class="flex flex-col sm:flex-row gap-6 justify-center mb-16">
+                    <button class="cyber-btn cyber-btn-primary magnetic energy-pulse px-8 py-4 text-lg">
+                        <i class="fas fa-rocket mr-2"></i>
+                        INITIATE SEQUENCE
+                    </button>
+                    <button class="cyber-btn px-8 py-4 text-lg magnetic">
+                        <i class="fas fa-brain mr-2"></i>
+                        NEURAL SCAN
+                    </button>
+                </div>
+                
+                <!-- Stats Counter -->
+                <div data-animate="fade-up" class="grid grid-cols-2 md:grid-cols-4 gap-8 mt-20">
+                    <div class="glass-card p-6 neon-glow">
+                        <div class="text-3xl font-bold text-cyber-blue mb-2" data-animate="counter" data-target="10000">0</div>
+                        <div class="text-sm text-gray-400 font-cyber">NEURAL LINKS</div>
+                    </div>
+                    <div class="glass-card p-6 neon-glow">
+                        <div class="text-3xl font-bold text-cyber-pink mb-2" data-animate="counter" data-target="500">0</div>
+                        <div class="text-sm text-gray-400 font-cyber">PROTOCOLS</div>
+                    </div>
+                    <div class="glass-card p-6 neon-glow">
+                        <div class="text-3xl font-bold text-cyber-purple mb-2" data-animate="counter" data-target="98">0</div>
+                        <div class="text-sm text-gray-400 font-cyber">SUCCESS RATE</div>
+                    </div>
+                    <div class="glass-card p-6 neon-glow">
+                        <div class="text-3xl font-bold text-yellow-400 mb-2" data-animate="counter" data-target="24">0</div>
+                        <div class="text-sm text-gray-400 font-cyber">SECTORS</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Scroll Indicator -->
+            <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+                <div class="w-6 h-10 border-2 border-cyber-blue rounded-full flex justify-center">
+                    <div class="w-1 h-3 bg-cyber-blue rounded-full mt-2 animate-pulse"></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Neural Enhancement Features -->
+        <section class="py-32 relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-20">
+                    <h2 data-animate="fade-up" class="text-4xl md:text-6xl font-cyber font-bold mb-6">
+                        NEURAL <span class="holo-text">PROTOCOLS</span>
+                    </h2>
+                    <p data-animate="fade-up" class="text-xl text-gray-400 max-w-3xl mx-auto">
+                        Advanced cognitive enhancement systems designed to optimize human learning potential through quantum neural interfaces.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Feature Cards -->
+                    <div data-animate="fade-up" class="glass-card p-8 hover:shadow-2xl transition-all duration-500 group magnetic">
+                        <div class="text-cyber-blue text-5xl mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-cyber-blue">NEURAL MAPPING</h3>
+                        <p class="text-gray-400 mb-6">Real-time cognitive pattern analysis and personalized learning pathway optimization.</p>
+                        <div class="scan-line"></div>
+                    </div>
+                    
+                    <div data-animate="fade-up" style="animation-delay: 0.2s;" class="glass-card p-8 hover:shadow-2xl transition-all duration-500 group magnetic">
+                        <div class="text-cyber-pink text-5xl mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-cyber-pink">QUANTUM CORE</h3>
+                        <p class="text-gray-400 mb-6">Quantum-enhanced processing units delivering exponential learning acceleration.</p>
+                        <div class="scan-line"></div>
+                    </div>
+                    
+                    <div data-animate="fade-up" style="animation-delay: 0.4s;" class="glass-card p-8 hover:shadow-2xl transition-all duration-500 group magnetic">
+                        <div class="text-cyber-purple text-5xl mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-cyber-purple">HIVE MIND</h3>
+                        <p class="text-gray-400 mb-6">Collaborative intelligence network connecting minds across dimensional barriers.</p>
+                        <div class="scan-line"></div>
+                    </div>
+                    
+                    <div data-animate="fade-up" style="animation-delay: 0.6s;" class="glass-card p-8 hover:shadow-2xl transition-all duration-500 group magnetic">
+                        <div class="text-yellow-400 text-5xl mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-atom"></i>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-yellow-400">MOLECULAR CODING</h3>
+                        <p class="text-gray-400 mb-6">DNA-level knowledge encoding for permanent skill integration and enhancement.</p>
+                        <div class="scan-line"></div>
+                    </div>
+                    
+                    <div data-animate="fade-up" style="animation-delay: 0.8s;" class="glass-card p-8 hover:shadow-2xl transition-all duration-500 group magnetic">
+                        <div class="text-green-400 text-5xl mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-green-400">REALITY MESH</h3>
+                        <p class="text-gray-400 mb-6">Augmented reality learning environments with haptic feedback systems.</p>
+                        <div class="scan-line"></div>
+                    </div>
+                    
+                    <div data-animate="fade-up" style="animation-delay: 1s;" class="glass-card p-8 hover:shadow-2xl transition-all duration-500 group magnetic">
+                        <div class="text-red-400 text-5xl mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-infinity"></i>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-red-400">INFINITY LOOP</h3>
+                        <p class="text-gray-400 mb-6">Continuous learning optimization through recursive neural feedback algorithms.</p>
+                        <div class="scan-line"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Training Modules Preview -->
+        <section class="py-32 bg-gradient-to-b from-transparent to-gray-900/20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-20">
+                    <h2 data-animate="fade-up" class="text-4xl md:text-6xl font-cyber font-bold mb-6">
+                        TRAINING <span class="holo-text">MODULES</span>
+                    </h2>
+                    <p data-animate="fade-up" class="text-xl text-gray-400 max-w-3xl mx-auto">
+                        Elite-level enhancement programs designed for cognitive warriors and digital pioneers.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Course Cards -->
+                    <div data-animate="zoom-in" class="glass-card p-8 hover:transform hover:scale-105 transition-all duration-500 magnetic">
+                        <div class="relative mb-6">
+                            <div class="w-full h-48 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-lg opacity-80"></div>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i class="fas fa-code text-6xl text-white"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-cyber-blue">QUANTUM PROGRAMMING</h3>
+                        <p class="text-gray-400 mb-6">Master the art of quantum computing and interdimensional code architecture.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-3xl font-bold text-cyber-blue">₦999</span>
+                            <span class="text-sm text-gray-500 font-cyber">12 CYCLES</span>
+                        </div>
+                        <button class="w-full mt-6 cyber-btn">ENGAGE MODULE</button>
+                    </div>
+                    
+                    <div data-animate="zoom-in" style="animation-delay: 0.2s;" class="glass-card p-8 hover:transform hover:scale-105 transition-all duration-500 magnetic">
+                        <div class="relative mb-6">
+                            <div class="w-full h-48 bg-gradient-to-br from-cyber-pink to-cyber-purple rounded-lg opacity-80"></div>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i class="fas fa-calculator text-6xl text-white"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-cyber-pink">NEURAL MATHEMATICS</h3>
+                        <p class="text-gray-400 mb-6">Advanced mathematical frameworks for AI consciousness development.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-3xl font-bold text-cyber-pink">₦799</span>
+                            <span class="text-sm text-gray-500 font-cyber">8 CYCLES</span>
+                        </div>
+                        <button class="w-full mt-6 cyber-btn cyber-btn-primary">ENGAGE MODULE</button>
+                    </div>
+                    
+                    <div data-animate="zoom-in" style="animation-delay: 0.4s;" class="glass-card p-8 hover:transform hover:scale-105 transition-all duration-500 magnetic">
+                        <div class="relative mb-6">
+                            <div class="w-full h-48 bg-gradient-to-br from-green-400 to-cyber-blue rounded-lg opacity-80"></div>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i class="fas fa-language text-6xl text-white"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-green-400">XENOLINGUISTICS</h3>
+                        <p class="text-gray-400 mb-6">Universal communication protocols for interspecies dialogue systems.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-3xl font-bold text-green-400">₦599</span>
+                            <span class="text-sm text-gray-500 font-cyber">6 CYCLES</span>
+                        </div>
+                        <button class="w-full mt-6 cyber-btn">ENGAGE MODULE</button>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-16">
+                    <button data-animate="fade-up" class="cyber-btn cyber-btn-primary px-12 py-4 text-lg magnetic">
+                        <i class="fas fa-rocket mr-2"></i>
+                        ACCESS FULL ARCHIVE
+                    </button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Neural Testimonials -->
+        <section class="py-32 relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-20">
+                    <h2 data-animate="fade-up" class="text-4xl md:text-6xl font-cyber font-bold mb-6">
+                        NEURAL <span class="holo-text">FEEDBACK</span>
+                    </h2>
+                    <p data-animate="fade-up" class="text-xl text-gray-400 max-w-3xl mx-auto">
+                        Verified testimonials from enhanced individuals who have transcended their cognitive limitations.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Testimonial Cards -->
+                    <div data-animate="fade-left" class="glass-card p-8 hover:shadow-2xl transition-all duration-500 magnetic">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-full flex items-center justify-center text-white font-cyber font-bold text-xl">
+                                Σ
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="font-cyber font-bold text-cyber-blue">SIGMA-7</h4>
+                                <p class="text-gray-400 text-sm">QUANTUM ENGINEER</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 mb-6">"The neural enhancement protocols increased my processing speed by 847%. I can now perceive code in eleven dimensions simultaneously."</p>
+                        <div class="flex text-cyber-blue">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    
+                    <div data-animate="fade-up" class="glass-card p-8 hover:shadow-2xl transition-all duration-500 magnetic">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-br from-cyber-pink to-red-500 rounded-full flex items-center justify-center text-white font-cyber font-bold text-xl">
+                                Ψ
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="font-cyber font-bold text-cyber-pink">PSI-OMEGA</h4>
+                                <p class="text-gray-400 text-sm">DATA ARCHITECT</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 mb-6">"After the molecular coding upgrade, I achieved perfect memory integration. Every algorithm is permanently etched into my neural pathways."</p>
+                        <div class="flex text-cyber-pink">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    
+                    <div data-animate="fade-right" class="glass-card p-8 hover:shadow-2xl transition-all duration-500 magnetic">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-br from-green-400 to-cyber-blue rounded-full flex items-center justify-center text-white font-cyber font-bold text-xl">
+                                Δ
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="font-cyber font-bold text-green-400">DELTA-PRIME</h4>
+                                <p class="text-gray-400 text-sm">REALITY HACKER</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 mb-6">"The reality mesh training allowed me to manipulate spacetime matrices. I now exist in three parallel dimensions concurrently."</p>
+                        <div class="flex text-green-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Neural Link -->
+        <section class="py-32 bg-gradient-to-b from-transparent to-cyber-dark">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div data-animate="fade-up" class="mb-12">
+                    <h2 class="text-4xl md:text-6xl font-cyber font-bold mb-6">
+                        ESTABLISH <span class="holo-text">NEURAL LINK</span>
+                    </h2>
+                    <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+                        Ready to transcend your cognitive boundaries? Initialize neural handshake protocol.
+                    </p>
+                </div>
+                
+                <div data-animate="stagger" class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+                    <div class="glass-card p-8 text-left">
+                        <h3 class="text-xl font-cyber font-bold mb-4 text-cyber-blue">DIRECT NEURAL CHANNEL</h3>
+                        <div class="space-y-3 text-gray-400">
+                            <div class="flex items-center">
+                                <i class="fas fa-satellite-dish text-cyber-blue w-6"></i>
+                                <span class="ml-3">Sector 7-Alpha, Quantum District</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-broadcast-tower text-cyber-blue w-6"></i>
+                                <span class="ml-3">+1.555.NEURAL.7</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-envelope-open text-cyber-blue w-6"></i>
+                                <span class="ml-3">neural@cyber.academy</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-clock text-cyber-blue w-6"></i>
+                                <span class="ml-3">24/7 Quantum Time</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-card p-8">
+                        <form class="space-y-4">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <input type="text" placeholder="Neural ID" class="w-full px-4 py-3 bg-gray-800/50 text-white border border-cyber-blue/30 rounded-lg focus:outline-none focus:border-cyber-blue focus:ring-1 focus:ring-cyber-blue font-mono">
+                                <input type="text" placeholder="Consciousness Level" class="w-full px-4 py-3 bg-gray-800/50 text-white border border-cyber-blue/30 rounded-lg focus:outline-none focus:border-cyber-blue focus:ring-1 focus:ring-cyber-blue font-mono">
+                            </div>
+                            <input type="email" placeholder="quantum.email@neural.net" class="w-full px-4 py-3 bg-gray-800/50 text-white border border-cyber-blue/30 rounded-lg focus:outline-none focus:border-cyber-blue focus:ring-1 focus:ring-cyber-blue font-mono">
+                            <select class="w-full px-4 py-3 bg-gray-800/50 text-white border border-cyber-blue/30 rounded-lg focus:outline-none focus:border-cyber-blue focus:ring-1 focus:ring-cyber-blue font-mono">
+                                <option>Select Enhancement Protocol</option>
+                                <option>Quantum Programming</option>
+                                <option>Neural Mathematics</option>
+                                <option>Xenolinguistics</option>
+                                <option>Reality Mesh Training</option>
+                                <option>Full Neural Integration</option>
+                            </select>
+                            <textarea rows="4" placeholder="Describe your current cognitive limitations..." class="w-full px-4 py-3 bg-gray-800/50 text-white border border-cyber-blue/30 rounded-lg focus:outline-none focus:border-cyber-blue focus:ring-1 focus:ring-cyber-blue font-mono"></textarea>
+                            <button type="submit" class="w-full cyber-btn cyber-btn-primary py-4 magnetic">
+                                <i class="fas fa-paper-plane mr-2"></i>
+                                TRANSMIT NEURAL DATA
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer Container -->
+    <div id="footer-container"></div>
+    
+    <!-- Scripts -->
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/animations.js"></script>
+    
+    <!-- Additional Interactive Scripts -->
+    <script>
+        // Enhanced form interaction
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.querySelector('form');
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Show success message with cyber effect
+                    const button = form.querySelector('button[type="submit"]');
+                    const originalText = button.innerHTML;
+                    
+                    button.innerHTML = '<i class="fas fa-check mr-2"></i>NEURAL LINK ESTABLISHED';
+                    button.style.background = '#39ff14';
+                    button.style.borderColor = '#39ff14';
+                    
+                    setTimeout(() => {
+                        button.innerHTML = originalText;
+                        button.style.background = '';
+                        button.style.borderColor = '';
+                        form.reset();
+                    }, 3000);
+                });
+            }
+            
+            // Add matrix rain effect on scroll
+            let ticking = false;
+            
+            function updateParallax() {
+                const scrolled = window.pageYOffset;
+                const parallax = document.querySelectorAll('[data-parallax]');
+                
+                parallax.forEach(element => {
+                    const speed = element.dataset.parallax;
+                    const yPos = -(scrolled * speed);
+                    element.style.transform = `translate3d(0, ${yPos}px, 0)`;
+                });
+                
+                ticking = false;
+            }
+            
+            function requestTick() {
+                if (!ticking) {
+                    requestAnimationFrame(updateParallax);
+                    ticking = true;
+                }
+            }
+            
+            window.addEventListener('scroll', requestTick);
+        });
+        
+        // Magnetic button effects enhancement
+        document.querySelectorAll('.magnetic').forEach(element => {
+            element.addEventListener('mouseenter', function() {
+                this.style.transition = 'transform 0.3s ease';
+            });
+            
+            element.addEventListener('mouseleave', function() {
+                this.style.transform = 'translate(0, 0) scale(1)';
+            });
+        });
+        
+        // Add cyber glitch effect to title on hover
+        const title = document.querySelector('h1');
+        if (title) {
+            title.addEventListener('mouseenter', function() {
+                this.style.animation = 'glitchEffect 0.5s ease-out';
             });
         }
-
-        // Initial animation check
-        animateOnScroll();
-
-        // Listen for scroll events and animate on every scroll
-        window.addEventListener('scroll', animateOnScroll);
-
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-
-        // Form submission (basic)
-        document.querySelector('form').addEventListener('submit', function(e) {
-            e.preventDefault();
-            alert('Thank you for your message! We will get back to you soon.');
-            this.reset();
-        });
-
-        // Add active class to navigation based on scroll position
-        window.addEventListener('scroll', () => {
-            const sections = document.querySelectorAll('section[id]');
-            const navLinks = document.querySelectorAll('nav a[href^="#"]');
-            
-            let current = '';
-            sections.forEach(section => {
-                const sectionTop = section.offsetTop - 100;
-                if (pageYOffset >= sectionTop) {
-                    current = section.getAttribute('id');
-                }
-            });
-
-            navLinks.forEach(link => {
-                link.classList.remove('text-blue-600');
-                link.classList.add('text-gray-600');
-                if (link.getAttribute('href') === `#${current}`) {
-                    link.classList.remove('text-gray-600');
-                    link.classList.add('text-blue-600');
-                }
-            });
-        });
     </script>
 </body>
 </html>

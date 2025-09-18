@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYBER ACADEMY - Training Modules</title>
+    
+    <!-- Preconnect to external resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- External Libraries -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'cyber': ['Orbitron', 'monospace'],
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'cyber-dark': '#0b0f1a',
+                        'cyber-blue': '#00e5ff',
+                        'cyber-purple': '#7c3aed',
+                        'cyber-pink': '#ff2d95',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cyber-dark text-white font-inter overflow-x-hidden">
+    
+    <!-- Animated Background -->
+    <div class="cyber-grid"></div>
+    
+    <!-- Header Container -->
+    <div id="header-container"></div>
+    
+    <!-- Main Content -->
+    <main class="pt-20">
+        
+        <!-- Hero Section -->
+        <section class="min-h-screen flex items-center justify-center relative overflow-hidden">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center z-10">
+                <div data-animate="glitch-text" class="mb-12">
+                    <h1 class="text-4xl md:text-7xl font-cyber font-black mb-6 leading-tight">
+                        TRAINING <span class="holo-text">MODULES</span>
+                    </h1>
+                    <div class="text-xl md:text-2xl text-gray-300 mb-2 font-mono">
+                        <span data-animate="typewriter" data-text="// COGNITIVE_ENHANCEMENT_PROTOCOLS_LOADED" data-speed="50"></span>
+                    </div>
+                </div>
+                
+                <div data-animate="fade-up" class="mb-16">
+                    <p class="text-lg md:text-2xl text-gray-300 max-w-4xl mx-auto leading-relaxed">
+                        Elite-level enhancement programs designed for cognitive warriors and digital pioneers. 
+                        Each module delivers exponential intelligence amplification through quantum learning matrices.
+                    </p>
+                </div>
+                
+                <!-- Course Filters -->
+                <div data-animate="stagger" class="flex flex-wrap justify-center gap-4 mb-12">
+                    <button class="filter-btn active cyber-btn px-6 py-2 text-sm" data-filter="all">ALL MODULES</button>
+                    <button class="filter-btn cyber-btn px-6 py-2 text-sm" data-filter="programming">PROGRAMMING</button>
+                    <button class="filter-btn cyber-btn px-6 py-2 text-sm" data-filter="mathematics">MATHEMATICS</button>
+                    <button class="filter-btn cyber-btn px-6 py-2 text-sm" data-filter="science">QUANTUM SCIENCE</button>
+                    <button class="filter-btn cyber-btn px-6 py-2 text-sm" data-filter="language">LINGUISTICS</button>
+                    <button class="filter-btn cyber-btn px-6 py-2 text-sm" data-filter="advanced">ADVANCED</button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Course Grid -->
+        <section class="py-32 relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div id="course-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Programming Courses -->
+                    <div data-animate="fade-up" class="course-card glass-card p-8 hover:transform hover:scale-105 transition-all duration-500 magnetic" data-category="programming">
+                        <div class="relative mb-6">
+                            <div class="w-full h-48 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-lg opacity-80 flex items-center justify-center">
+                                <i class="fas fa-code text-6xl text-white"></i>
+                            </div>
+                            <div class="absolute top-4 right-4">
+                                <span class="bg-cyber-blue/20 text-cyber-blue px-3 py-1 rounded-full text-xs font-cyber">LEVEL: ALPHA</span>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-cyber-blue">QUANTUM PROGRAMMING</h3>
+                        <p class="text-gray-400 mb-6">Master the art of quantum computing and interdimensional code architecture. Learn to program across multiple reality layers.</p>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-clock text-cyber-blue mr-2"></i>
+                                12 Cycles (6 weeks)
+                            </div>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-users text-cyber-blue mr-2"></i>
+                                847 Neural Links Active
+                            </div>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-star text-yellow-400 mr-2"></i>
+                                4.9/5.0 Enhancement Rating
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-3xl font-bold text-cyber-blue">₦999</span>
+                            <span class="text-sm text-gray-500 font-cyber">per cycle</span>
+                        </div>
+                        <button class="w-full cyber-btn magnetic course-enroll" data-course="quantum-programming">ENGAGE MODULE</button>
+                    </div>
+                    
+                    <div data-animate="fade-up" style="animation-delay: 0.1s;" class="course-card glass-card p-8 hover:transform hover:scale-105 transition-all duration-500 magnetic" data-category="programming">
+                        <div class="relative mb-6">
+                            <div class="w-full h-48 bg-gradient-to-br from-green-400 to-cyber-blue rounded-lg opacity-80 flex items-center justify-center">
+                                <i class="fas fa-robot text-6xl text-white"></i>
+                            </div>
+                            <div class="absolute top-4 right-4">
+                                <span class="bg-green-400/20 text-green-400 px-3 py-1 rounded-full text-xs font-cyber">LEVEL: OMEGA</span>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-green-400">AI CONSCIOUSNESS</h3>
+                        <p class="text-gray-400 mb-6">Create self-aware artificial intelligence entities. Build digital consciousness from quantum neural networks and recursive algorithms.</p>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-clock text-green-400 mr-2"></i>
+                                18 Cycles (9 weeks)
+                            </div>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-users text-green-400 mr-2"></i>
+                                234 Neural Links Active
+                            </div>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-star text-yellow-400 mr-2"></i>
+                                5.0/5.0 Enhancement Rating
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-3xl font-bold text-green-400">₦2,499</span>
+                            <span class="text-sm text-gray-500 font-cyber">per cycle</span>
+                        </div>
+                        <button class="w-full cyber-btn magnetic course-enroll" data-course="ai-consciousness">ENGAGE MODULE</button>
+                    </div>
+                    
+                    <!-- Mathematics Courses -->
+                    <div data-animate="fade-up" style="animation-delay: 0.2s;" class="course-card glass-card p-8 hover:transform hover:scale-105 transition-all duration-500 magnetic" data-category="mathematics">
+                        <div class="relative mb-6">
+                            <div class="w-full h-48 bg-gradient-to-br from-cyber-pink to-cyber-purple rounded-lg opacity-80 flex items-center justify-center">
+                                <i class="fas fa-calculator text-6xl text-white"></i>
+                            </div>
+                            <div class="absolute top-4 right-4">
+                                <span class="bg-cyber-pink/20 text-cyber-pink px-3 py-1 rounded-full text-xs font-cyber">LEVEL: BETA</span>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-cyber-pink">NEURAL MATHEMATICS</h3>
+                        <p class="text-gray-400 mb-6">Advanced mathematical frameworks for AI consciousness development. Master multidimensional calculus and quantum probability.</p>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-clock text-cyber-pink mr-2"></i>
+                                8 Cycles (4 weeks)
+                            </div>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-users text-cyber-pink mr-2"></i>
+                                1,234 Neural Links Active
+                            </div>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-star text-yellow-400 mr-2"></i>
+                                4.8/5.0 Enhancement Rating
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-3xl font-bold text-cyber-pink">₦799</span>
+                            <span class="text-sm text-gray-500 font-cyber">per cycle</span>
+                        </div>
+                        <button class="w-full cyber-btn cyber-btn-primary magnetic course-enroll" data-course="neural-mathematics">ENGAGE MODULE</button>
+                    </div>
+                    
+                    <div data-animate="fade-up" style="animation-delay: 0.3s;" class="course-card glass-card p-8 hover:transform hover:scale-105 transition-all duration-500 magnetic" data-category="mathematics">
+                        <div class="relative mb-6">
+                            <div class="w-full h-48 bg-gradient-to-br from-purple-600 to-indigo-800 rounded-lg opacity-80 flex items-center justify-center">
+                                <i class="fas fa-infinity text-6xl text-white"></i>
+                            </div>
+                            <div class="absolute top-4 right-4">
+                                <span class="bg-purple-600/20 text-purple-400 px-3 py-1 rounded-full text-xs font-cyber">LEVEL: SIGMA</span>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-purple-400">QUANTUM CALCULUS</h3>
+                        <p class="text-gray-400 mb-6">Navigate infinite dimensions through advanced mathematical abstractions. Solve problems that exist outside spacetime.</p>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-clock text-purple-400 mr-2"></i>
+                                ∞ Cycles (Timeless)
+                            </div>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-users text-purple-400 mr-2"></i>
+                                42 Neural Links Active
+                            </div>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-star text-yellow-400 mr-2"></i>
+                                ∞/5.0 Enhancement Rating
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-3xl font-bold text-purple-400">₦9,999</span>
+                            <span class="text-sm text-gray-500 font-cyber">per cycle</span>
+                        </div>
+                        <button class="w-full cyber-btn magnetic course-enroll" data-course="quantum-calculus">ENGAGE MODULE</button>
+                    </div>
+                    
+                    <!-- Language Courses -->
+                    <div data-animate="fade-up" style="animation-delay: 0.4s;" class="course-card glass-card p-8 hover:transform hover:scale-105 transition-all duration-500 magnetic" data-category="language">
+                        <div class="relative mb-6">
+                            <div class="w-full h-48 bg-gradient-to-br from-cyan-400 to-blue-600 rounded-lg opacity-80 flex items-center justify-center">
+                                <i class="fas fa-language text-6xl text-white"></i>
+                            </div>
+                            <div class="absolute top-4 right-4">
+                                <span class="bg-cyan-400/20 text-cyan-400 px-3 py-1 rounded-full text-xs font-cyber">LEVEL: GAMMA</span>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-cyan-400">XENOLINGUISTICS</h3>
+                        <p class="text-gray-400 mb-6">Universal communication protocols for interspecies dialogue systems. Master alien languages and dimensional communication.</p>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-clock text-cyan-400 mr-2"></i>
+                                6 Cycles (3 weeks)
+                            </div>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-users text-cyan-400 mr-2"></i>
+                                567 Neural Links Active
+                            </div>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-star text-yellow-400 mr-2"></i>
+                                4.7/5.0 Enhancement Rating
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-3xl font-bold text-cyan-400">₦599</span>
+                            <span class="text-sm text-gray-500 font-cyber">per cycle</span>
+                        </div>
+                        <button class="w-full cyber-btn magnetic course-enroll" data-course="xenolinguistics">ENGAGE MODULE</button>
+                    </div>
+                    
+                    <div data-animate="fade-up" style="animation-delay: 0.5s;" class="course-card glass-card p-8 hover:transform hover:scale-105 transition-all duration-500 magnetic" data-category="language">
+                        <div class="relative mb-6">
+                            <div class="w-full h-48 bg-gradient-to-br from-amber-400 to-orange-600 rounded-lg opacity-80 flex items-center justify-center">
+                                <i class="fas fa-comments text-6xl text-white"></i>
+                            </div>
+                            <div class="absolute top-4 right-4">
+                                <span class="bg-amber-400/20 text-amber-400 px-3 py-1 rounded-full text-xs font-cyber">LEVEL: DELTA</span>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-amber-400">TELEPATHIC PROTOCOLS</h3>
+                        <p class="text-gray-400 mb-6">Direct mind-to-mind communication enhancement. Transmit thoughts across dimensional barriers without verbal interface.</p>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-clock text-amber-400 mr-2"></i>
+                                15 Cycles (8 weeks)
+                            </div>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-users text-amber-400 mr-2"></i>
+                                123 Neural Links Active
+                            </div>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-star text-yellow-400 mr-2"></i>
+                                4.9/5.0 Enhancement Rating
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-3xl font-bold text-amber-400">₦1,999</span>
+                            <span class="text-sm text-gray-500 font-cyber">per cycle</span>
+                        </div>
+                        <button class="w-full cyber-btn magnetic course-enroll" data-course="telepathic-protocols">ENGAGE MODULE</button>
+                    </div>
+                    
+                    <!-- Science Courses -->
+                    <div data-animate="fade-up" style="animation-delay: 0.6s;" class="course-card glass-card p-8 hover:transform hover:scale-105 transition-all duration-500 magnetic" data-category="science">
+                        <div class="relative mb-6">
+                            <div class="w-full h-48 bg-gradient-to-br from-red-500 to-pink-600 rounded-lg opacity-80 flex items-center justify-center">
+                                <i class="fas fa-atom text-6xl text-white"></i>
+                            </div>
+                            <div class="absolute top-4 right-4">
+                                <span class="bg-red-500/20 text-red-400 px-3 py-1 rounded-full text-xs font-cyber">LEVEL: THETA</span>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-red-400">QUANTUM PHYSICS</h3>
+                        <p class="text-gray-400 mb-6">Manipulate reality at the subatomic level. Control quantum states and probability matrices to bend spacetime.</p>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-clock text-red-400 mr-2"></i>
+                                20 Cycles (10 weeks)
+                            </div>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-users text-red-400 mr-2"></i>
+                                345 Neural Links Active
+                            </div>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-star text-yellow-400 mr-2"></i>
+                                5.0/5.0 Enhancement Rating
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-3xl font-bold text-red-400">₦3,999</span>
+                            <span class="text-sm text-gray-500 font-cyber">per cycle</span>
+                        </div>
+                        <button class="w-full cyber-btn magnetic course-enroll" data-course="quantum-physics">ENGAGE MODULE</button>
+                    </div>
+                    
+                    <!-- Advanced Courses -->
+                    <div data-animate="fade-up" style="animation-delay: 0.7s;" class="course-card glass-card p-8 hover:transform hover:scale-105 transition-all duration-500 magnetic" data-category="advanced">
+                        <div class="relative mb-6">
+                            <div class="w-full h-48 bg-gradient-to-br from-violet-600 to-fuchsia-600 rounded-lg opacity-80 flex items-center justify-center">
+                                <i class="fas fa-user-secret text-6xl text-white"></i>
+                            </div>
+                            <div class="absolute top-4 right-4">
+                                <span class="bg-violet-600/20 text-violet-400 px-3 py-1 rounded-full text-xs font-cyber">LEVEL: PSI</span>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-violet-400">CONSCIOUSNESS UPLOADING</h3>
+                        <p class="text-gray-400 mb-6">Transfer your consciousness to digital realms. Achieve digital immortality through quantum consciousness migration.</p>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-clock text-violet-400 mr-2"></i>
+                                30 Cycles (15 weeks)
+                            </div>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-users text-violet-400 mr-2"></i>
+                                7 Neural Links Active
+                            </div>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-star text-yellow-400 mr-2"></i>
+                                ★ CLASSIFIED
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-3xl font-bold text-violet-400">₦99,999</span>
+                            <span class="text-sm text-gray-500 font-cyber">per cycle</span>
+                        </div>
+                        <button class="w-full cyber-btn magnetic course-enroll" data-course="consciousness-uploading">ENGAGE MODULE</button>
+                    </div>
+                    
+                    <div data-animate="fade-up" style="animation-delay: 0.8s;" class="course-card glass-card p-8 hover:transform hover:scale-105 transition-all duration-500 magnetic" data-category="advanced">
+                        <div class="relative mb-6">
+                            <div class="w-full h-48 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-lg opacity-80 flex items-center justify-center">
+                                <i class="fas fa-eye text-6xl text-white"></i>
+                            </div>
+                            <div class="absolute top-4 right-4">
+                                <span class="bg-emerald-500/20 text-emerald-400 px-3 py-1 rounded-full text-xs font-cyber">LEVEL: OMEGA</span>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-emerald-400">REALITY MANIPULATION</h3>
+                        <p class="text-gray-400 mb-6">Master control over physical reality through advanced consciousness projection and quantum field manipulation.</p>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-clock text-emerald-400 mr-2"></i>
+                                ∞ Cycles (Eternal)
+                            </div>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-users text-emerald-400 mr-2"></i>
+                                3 Neural Links Active
+                            </div>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <i class="fas fa-star text-yellow-400 mr-2"></i>
+                                ★ TOP SECRET
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-3xl font-bold text-emerald-400">₦999,999</span>
+                            <span class="text-sm text-gray-500 font-cyber">per cycle</span>
+                        </div>
+                        <button class="w-full cyber-btn magnetic course-enroll" data-course="reality-manipulation">ENGAGE MODULE</button>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+        
+        <!-- Course Enrollment Modal (Hidden by default) -->
+        <div id="enrollment-modal" class="fixed inset-0 bg-black/80 backdrop-blur-md hidden z-50">
+            <div class="flex items-center justify-center min-h-screen p-4">
+                <div class="glass-card p-8 max-w-md w-full relative">
+                    <button id="close-modal" class="absolute top-4 right-4 text-gray-400 hover:text-white">
+                        <i class="fas fa-times text-2xl"></i>
+                    </button>
+                    
+                    <div class="text-center">
+                        <div class="text-4xl text-cyber-blue mb-4">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3 class="text-2xl font-cyber font-bold mb-4 text-cyber-blue">NEURAL LINK ESTABLISHED</h3>
+                        <p class="text-gray-300 mb-8">
+                            Your consciousness has been successfully integrated into the training matrix. 
+                            Enhancement protocols will begin immediately.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Neural ID:</span>
+                                <span class="text-cyber-blue font-mono">NX-847-∆</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Enhancement Level:</span>
+                                <span class="text-green-400 font-mono">OPTIMAL</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Training Commences:</span>
+                                <span class="text-cyan-400 font-mono">IMMEDIATELY</span>
+                            </div>
+                        </div>
+                        <button class="w-full mt-8 cyber-btn cyber-btn-primary">BEGIN ENHANCEMENT</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </main>
+    
+    <!-- Footer Container -->
+    <div id="footer-container"></div>
+    
+    <!-- Scripts -->
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/animations.js"></script>
+    
+    <!-- Course Filtering and Modal Script -->
+    <script>
+        // Course filtering functionality
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const courseCards = document.querySelectorAll('.course-card');
+        
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                button.classList.add('active');
+                
+                const filter = button.getAttribute('data-filter');
+                
+                courseCards.forEach(card => {
+                    const category = card.getAttribute('data-category');
+                    
+                    if (filter === 'all' || category === filter) {
+                        card.style.display = 'block';
+                        card.style.animation = 'fadeIn 0.5s ease-in-out';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Modal functionality
+        const modal = document.getElementById('enrollment-modal');
+        const closeModal = document.getElementById('close-modal');
+        const enrollButtons = document.querySelectorAll('.course-enroll');
+        
+        enrollButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const course = button.getAttribute('data-course');
+                modal.classList.remove('hidden');
+                
+                // Add enrollment animation
+                button.innerHTML = '<i class="fas fa-check mr-2"></i>NEURAL LINK ACTIVE';
+                button.style.background = '#39ff14';
+                button.style.borderColor = '#39ff14';
+                button.disabled = true;
+            });
+        });
+        
+        closeModal.addEventListener('click', () => {
+            modal.classList.add('hidden');
+        });
+        
+        // Close modal on outside click
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.classList.add('hidden');
+            }
+        });
+        
+        // Add CSS animation for filter effects
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes fadeIn {
+                from { opacity: 0; transform: translateY(20px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+            
+            .filter-btn.active {
+                background: var(--neon-cyan);
+                color: var(--primary-dark);
+                border-color: var(--neon-cyan);
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+    
+</body>
+</html>

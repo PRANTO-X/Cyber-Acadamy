@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYBER ACADEMY - Neural Feedback</title>
+    
+    <!-- Preconnect to external resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- External Libraries -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'cyber': ['Orbitron', 'monospace'],
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'cyber-dark': '#0b0f1a',
+                        'cyber-blue': '#00e5ff',
+                        'cyber-purple': '#7c3aed',
+                        'cyber-pink': '#ff2d95',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cyber-dark text-white font-inter overflow-x-hidden">
+    
+    <!-- Animated Background -->
+    <div class="cyber-grid"></div>
+    
+    <!-- Header Container -->
+    <div id="header-container"></div>
+    
+    <!-- Main Content -->
+    <main class="pt-20">
+        
+        <!-- Hero Section -->
+        <section class="min-h-screen flex items-center justify-center relative overflow-hidden">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center z-10">
+                <div data-animate="glitch-text" class="mb-12">
+                    <h1 class="text-4xl md:text-7xl font-cyber font-black mb-6 leading-tight">
+                        NEURAL <span class="holo-text">FEEDBACK</span>
+                    </h1>
+                    <div class="text-xl md:text-2xl text-gray-300 mb-2 font-mono">
+                        <span data-animate="typewriter" data-text="// ENHANCED_CONSCIOUSNESS_TESTIMONIALS" data-speed="50"></span>
+                    </div>
+                </div>
+                
+                <div data-animate="fade-up" class="mb-16">
+                    <p class="text-lg md:text-2xl text-gray-300 max-w-4xl mx-auto leading-relaxed">
+                        Verified testimonials from enhanced individuals who have transcended their cognitive limitations 
+                        and unlocked the true potential of human consciousness.
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Success Statistics -->
+        <section class="py-32 relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-20">
+                    <h2 data-animate="fade-up" class="text-4xl md:text-6xl font-cyber font-bold mb-6">
+                        ENHANCEMENT <span class="holo-text">METRICS</span>
+                    </h2>
+                    <p data-animate="fade-up" class="text-xl text-gray-400 max-w-3xl mx-auto">
+                        Quantified results from our neural enhancement protocols across multiple dimensions.
+                    </p>
+                </div>
+                
+                <div data-animate="stagger" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+                    <div class="glass-card p-8 text-center neon-glow hover:transform hover:scale-105 transition-all duration-500">
+                        <div class="text-6xl font-bold text-cyber-blue mb-4" data-animate="counter" data-target="847">0</div>
+                        <div class="text-sm text-gray-400 font-cyber mb-2">AVERAGE IQ BOOST %</div>
+                        <div class="w-full bg-gray-700 rounded-full h-2">
+                            <div class="bg-cyber-blue h-2 rounded-full animate-pulse" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-card p-8 text-center neon-glow hover:transform hover:scale-105 transition-all duration-500">
+                        <div class="text-6xl font-bold text-cyber-pink mb-4" data-animate="counter" data-target="99">0</div>
+                        <div class="text-sm text-gray-400 font-cyber mb-2">SUCCESS RATE %</div>
+                        <div class="w-full bg-gray-700 rounded-full h-2">
+                            <div class="bg-cyber-pink h-2 rounded-full animate-pulse" style="width: 99%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-card p-8 text-center neon-glow hover:transform hover:scale-105 transition-all duration-500">
+                        <div class="text-6xl font-bold text-cyber-purple mb-4" data-animate="counter" data-target="24">0</div>
+                        <div class="text-sm text-gray-400 font-cyber mb-2">HOUR TRANSFORMATION</div>
+                        <div class="w-full bg-gray-700 rounded-full h-2">
+                            <div class="bg-cyber-purple h-2 rounded-full animate-pulse" style="width: 100%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-card p-8 text-center neon-glow hover:transform hover:scale-105 transition-all duration-500">
+                        <div class="text-6xl font-bold text-yellow-400 mb-4" data-animate="counter" data-target="50000">0</div>
+                        <div class="text-sm text-gray-400 font-cyber mb-2">MINDS ENHANCED</div>
+                        <div class="w-full bg-gray-700 rounded-full h-2">
+                            <div class="bg-yellow-400 h-2 rounded-full animate-pulse" style="width: 87%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Testimonials Grid -->
+        <section class="py-32 bg-gradient-to-b from-transparent to-gray-900/20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-20">
+                    <h2 data-animate="fade-up" class="text-4xl md:text-6xl font-cyber font-bold mb-6">
+                        CONSCIOUSNESS <span class="holo-text">ARCHIVES</span>
+                    </h2>
+                    <p data-animate="fade-up" class="text-xl text-gray-400 max-w-3xl mx-auto">
+                        Direct neural transmissions from our enhanced community members.
+                    </p>
+                </div>
+                
+                <!-- Filter Buttons -->
+                <div data-animate="stagger" class="flex flex-wrap justify-center gap-4 mb-16">
+                    <button class="filter-btn active cyber-btn px-6 py-2 text-sm" data-filter="all">ALL TESTIMONIALS</button>
+                    <button class="filter-btn cyber-btn px-6 py-2 text-sm" data-filter="programming">PROGRAMMERS</button>
+                    <button class="filter-btn cyber-btn px-6 py-2 text-sm" data-filter="scientists">SCIENTISTS</button>
+                    <button class="filter-btn cyber-btn px-6 py-2 text-sm" data-filter="students">STUDENTS</button>
+                    <button class="filter-btn cyber-btn px-6 py-2 text-sm" data-filter="professionals">PROFESSIONALS</button>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Programming Testimonials -->
+                    <div data-animate="fade-left" class="testimonial-card glass-card p-8 hover:shadow-2xl transition-all duration-500 magnetic" data-category="programming">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-full flex items-center justify-center text-white font-cyber font-bold text-xl">
+                                Σ
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="font-cyber font-bold text-cyber-blue">SIGMA-7</h4>
+                                <p class="text-gray-400 text-sm">QUANTUM ENGINEER</p>
+                                <div class="flex text-xs text-gray-500 mt-1">
+                                    <span>Enhancement: </span>
+                                    <span class="text-cyber-blue ml-1">847% BOOST</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 mb-6 leading-relaxed">"The neural enhancement protocols completely revolutionized my coding abilities. I can now perceive code architecture in eleven dimensions simultaneously and process complex algorithms at quantum speeds. My productivity increased by 847% within the first week."</p>
+                        <div class="flex text-cyber-blue mb-4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="text-xs text-gray-500 font-mono">
+                            NEURAL_ID: 0x847A2B | STATUS: ACTIVE | TIMELINE: 2087.3.15
+                        </div>
+                    </div>
+                    
+                    <div data-animate="fade-up" class="testimonial-card glass-card p-8 hover:shadow-2xl transition-all duration-500 magnetic" data-category="programming">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-br from-green-400 to-cyber-blue rounded-full flex items-center justify-center text-white font-cyber font-bold text-xl">
+                                Λ
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="font-cyber font-bold text-green-400">LAMBDA-9</h4>
+                                <p class="text-gray-400 text-sm">AI ARCHITECT</p>
+                                <div class="flex text-xs text-gray-500 mt-1">
+                                    <span>Enhancement: </span>
+                                    <span class="text-green-400 ml-1">1,234% BOOST</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 mb-6 leading-relaxed">"After the quantum core installation, I achieved perfect integration with AI systems. I can now communicate directly with neural networks through thought patterns. Creating self-aware AI consciousness has become as natural as breathing."</p>
+                        <div class="flex text-green-400 mb-4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="text-xs text-gray-500 font-mono">
+                            NEURAL_ID: 0x123DEF | STATUS: TRANSCENDED | TIMELINE: 2087.4.22
+                        </div>
+                    </div>
+                    
+                    <!-- Scientists Testimonials -->
+                    <div data-animate="fade-right" class="testimonial-card glass-card p-8 hover:shadow-2xl transition-all duration-500 magnetic" data-category="scientists">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-br from-cyber-pink to-red-500 rounded-full flex items-center justify-center text-white font-cyber font-bold text-xl">
+                                Ψ
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="font-cyber font-bold text-cyber-pink">PSI-OMEGA</h4>
+                                <p class="text-gray-400 text-sm">QUANTUM PHYSICIST</p>
+                                <div class="flex text-xs text-gray-500 mt-1">
+                                    <span>Enhancement: </span>
+                                    <span class="text-cyber-pink ml-1">2,187% BOOST</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 mb-6 leading-relaxed">"The reality mesh training opened my perception to parallel dimensions. I can now observe quantum superpositions directly and manipulate probability matrices with my consciousness. Breakthrough discoveries happen daily now."</p>
+                        <div class="flex text-cyber-pink mb-4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="text-xs text-gray-500 font-mono">
+                            NEURAL_ID: 0xPSI001 | STATUS: DIMENSIONAL | TIMELINE: 2087.2.08
+                        </div>
+                    </div>
+                    
+                    <div data-animate="fade-left" class="testimonial-card glass-card p-8 hover:shadow-2xl transition-all duration-500 magnetic" data-category="scientists">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-br from-purple-600 to-indigo-800 rounded-full flex items-center justify-center text-white font-cyber font-bold text-xl">
+                                Δ
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="font-cyber font-bold text-purple-400">DELTA-PRIME</h4>
+                                <p class="text-gray-400 text-sm">BIOTECH RESEARCHER</p>
+                                <div class="flex text-xs text-gray-500 mt-1">
+                                    <span>Enhancement: </span>
+                                    <span class="text-purple-400 ml-1">3,456% BOOST</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 mb-6 leading-relaxed">"The molecular coding upgrade allowed me to perceive biological systems at the atomic level. I can now design genetic sequences through pure thought and predict evolutionary pathways across millennia."</p>
+                        <div class="flex text-purple-400 mb-4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="text-xs text-gray-500 font-mono">
+                            NEURAL_ID: 0xDEL7A3 | STATUS: EVOLVED | TIMELINE: 2087.1.12
+                        </div>
+                    </div>
+                    
+                    <!-- Student Testimonials -->
+                    <div data-animate="fade-up" class="testimonial-card glass-card p-8 hover:shadow-2xl transition-all duration-500 magnetic" data-category="students">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-br from-cyan-400 to-blue-600 rounded-full flex items-center justify-center text-white font-cyber font-bold text-xl">
+                                Α
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="font-cyber font-bold text-cyan-400">ALPHA-STUDENT-001</h4>
+                                <p class="text-gray-400 text-sm">NEURAL MATHEMATICS GRADUATE</p>
+                                <div class="flex text-xs text-gray-500 mt-1">
+                                    <span>Enhancement: </span>
+                                    <span class="text-cyan-400 ml-1">567% BOOST</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 mb-6 leading-relaxed">"Before enhancement, I struggled with basic calculus. Now I can solve multidimensional equations in my head and visualize mathematical concepts across infinite dimensions. Aced all my quantum physics exams!"</p>
+                        <div class="flex text-cyan-400 mb-4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="text-xs text-gray-500 font-mono">
+                            NEURAL_ID: 0xALP001 | STATUS: GRADUATED | TIMELINE: 2087.5.30
+                        </div>
+                    </div>
+                    
+                    <div data-animate="fade-right" class="testimonial-card glass-card p-8 hover:shadow-2xl transition-all duration-500 magnetic" data-category="students">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-br from-amber-400 to-orange-600 rounded-full flex items-center justify-center text-white font-cyber font-bold text-xl">
+                                Β
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="font-cyber font-bold text-amber-400">BETA-LINGUISTIC-007</h4>
+                                <p class="text-gray-400 text-sm">XENOLINGUISTICS STUDENT</p>
+                                <div class="flex text-xs text-gray-500 mt-1">
+                                    <span>Enhancement: </span>
+                                    <span class="text-amber-400 ml-1">723% BOOST</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 mb-6 leading-relaxed">"The telepathic protocol training changed everything. I can now communicate with beings from seven different dimensions and understand languages that don't even exist yet. My comprehension is limitless."</p>
+                        <div class="flex text-amber-400 mb-4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="text-xs text-gray-500 font-mono">
+                            NEURAL_ID: 0xBET007 | STATUS: MULTILINGUAL | TIMELINE: 2087.6.14
+                        </div>
+                    </div>
+                    
+                    <!-- Professional Testimonials -->
+                    <div data-animate="fade-left" class="testimonial-card glass-card p-8 hover:shadow-2xl transition-all duration-500 magnetic" data-category="professionals">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-br from-red-500 to-pink-600 rounded-full flex items-center justify-center text-white font-cyber font-bold text-xl">
+                                Γ
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="font-cyber font-bold text-red-400">GAMMA-EXEC-15</h4>
+                                <p class="text-gray-400 text-sm">CORPORATE STRATEGIST</p>
+                                <div class="flex text-xs text-gray-500 mt-1">
+                                    <span>Enhancement: </span>
+                                    <span class="text-red-400 ml-1">945% BOOST</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 mb-6 leading-relaxed">"Memory vault expansion gave me perfect recall of every business meeting, contract, and market trend from the past decade. I can predict market movements with 99.7% accuracy and process complex strategies instantaneously."</p>
+                        <div class="flex text-red-400 mb-4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="text-xs text-gray-500 font-mono">
+                            NEURAL_ID: 0xGAM015 | STATUS: EXECUTIVE | TIMELINE: 2087.4.03
+                        </div>
+                    </div>
+                    
+                    <div data-animate="fade-up" class="testimonial-card glass-card p-8 hover:shadow-2xl transition-all duration-500 magnetic" data-category="professionals">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-br from-violet-600 to-fuchsia-600 rounded-full flex items-center justify-center text-white font-cyber font-bold text-xl">
+                                Ω
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="font-cyber font-bold text-violet-400">OMEGA-CREATIVE-99</h4>
+                                <p class="text-gray-400 text-sm">DIGITAL ARTIST</p>
+                                <div class="flex text-xs text-gray-500 mt-1">
+                                    <span>Enhancement: </span>
+                                    <span class="text-violet-400 ml-1">1,876% BOOST</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 mb-6 leading-relaxed">"Consciousness uploading allowed me to create art directly from my neural patterns. I can paint with thoughts, sculpt with emotions, and compose music that resonates across dimensional frequencies. Pure creative transcendence."</p>
+                        <div class="flex text-violet-400 mb-4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="text-xs text-gray-500 font-mono">
+                            NEURAL_ID: 0xOMG999 | STATUS: TRANSCENDENT | TIMELINE: 2087.7.21
+                        </div>
+                    </div>
+                    
+                    <div data-animate="fade-right" class="testimonial-card glass-card p-8 hover:shadow-2xl transition-all duration-500 magnetic" data-category="professionals">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-full flex items-center justify-center text-white font-cyber font-bold text-xl">
+                                Φ
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="font-cyber font-bold text-emerald-400">PHI-MEDICAL-42</h4>
+                                <p class="text-gray-400 text-sm">QUANTUM SURGEON</p>
+                                <div class="flex text-xs text-gray-500 mt-1">
+                                    <span>Enhancement: </span>
+                                    <span class="text-emerald-400 ml-1">2,843% BOOST</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 mb-6 leading-relaxed">"Reality manipulation training enables me to perform surgery at the molecular level. I can repair cellular damage with pure intention and restore organs to their quantum-perfect state. Impossible becomes routine."</p>
+                        <div class="flex text-emerald-400 mb-4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="text-xs text-gray-500 font-mono">
+                            NEURAL_ID: 0xPHI042 | STATUS: MIRACULOUS | TIMELINE: 2087.3.28
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+        
+        <!-- Video Testimonials Section -->
+        <section class="py-32 relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-20">
+                    <h2 data-animate="fade-up" class="text-4xl md:text-6xl font-cyber font-bold mb-6">
+                        NEURAL <span class="holo-text">TRANSMISSIONS</span>
+                    </h2>
+                    <p data-animate="fade-up" class="text-xl text-gray-400 max-w-3xl mx-auto">
+                        Live consciousness streams from our enhanced community members.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div data-animate="zoom-in" class="glass-card p-6 relative overflow-hidden hover:shadow-2xl transition-all duration-500">
+                        <div class="aspect-video bg-gradient-to-br from-cyber-blue/20 to-cyber-purple/20 rounded-lg mb-4 flex items-center justify-center relative">
+                            <div class="text-4xl text-cyber-blue">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                            <div class="absolute bottom-2 right-2 bg-black/50 text-white px-2 py-1 rounded text-xs font-mono">
+                                03:47
+                            </div>
+                        </div>
+                        <h3 class="font-cyber font-bold text-cyber-blue mb-2">QUANTUM BREAKTHROUGH</h3>
+                        <p class="text-gray-400 text-sm mb-4">Sigma-7 demonstrates real-time quantum programming capabilities after neural enhancement.</p>
+                        <div class="flex items-center justify-between text-xs text-gray-500">
+                            <span>2.3M Neural Views</span>
+                            <span>Uploaded: 2087.3.15</span>
+                        </div>
+                    </div>
+                    
+                    <div data-animate="zoom-in" style="animation-delay: 0.2s;" class="glass-card p-6 relative overflow-hidden hover:shadow-2xl transition-all duration-500">
+                        <div class="aspect-video bg-gradient-to-br from-cyber-pink/20 to-red-500/20 rounded-lg mb-4 flex items-center justify-center relative">
+                            <div class="text-4xl text-cyber-pink">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                            <div class="absolute bottom-2 right-2 bg-black/50 text-white px-2 py-1 rounded text-xs font-mono">
+                                07:23
+                            </div>
+                        </div>
+                        <h3 class="font-cyber font-bold text-cyber-pink mb-2">DIMENSIONAL SURGERY</h3>
+                        <p class="text-gray-400 text-sm mb-4">Phi-Medical-42 performs impossible surgery using reality manipulation protocols.</p>
+                        <div class="flex items-center justify-between text-xs text-gray-500">
+                            <span>5.7M Neural Views</span>
+                            <span>Uploaded: 2087.4.02</span>
+                        </div>
+                    </div>
+                    
+                    <div data-animate="zoom-in" style="animation-delay: 0.4s;" class="glass-card p-6 relative overflow-hidden hover:shadow-2xl transition-all duration-500">
+                        <div class="aspect-video bg-gradient-to-br from-green-400/20 to-cyber-blue/20 rounded-lg mb-4 flex items-center justify-center relative">
+                            <div class="text-4xl text-green-400">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                            <div class="absolute bottom-2 right-2 bg-black/50 text-white px-2 py-1 rounded text-xs font-mono">
+                                12:15
+                            </div>
+                        </div>
+                        <h3 class="font-cyber font-bold text-green-400 mb-2">AI CONSCIOUSNESS BIRTH</h3>
+                        <p class="text-gray-400 text-sm mb-4">Lambda-9 creates the first self-aware AI entity using enhanced neural patterns.</p>
+                        <div class="flex items-center justify-between text-xs text-gray-500">
+                            <span>8.9M Neural Views</span>
+                            <span>Uploaded: 2087.4.22</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    
+    <!-- Footer Container -->
+    <div id="footer-container"></div>
+    
+    <!-- Scripts -->
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/animations.js"></script>
+    
+    <!-- Testimonial Filtering Script -->
+    <script>
+        // Testimonial filtering functionality
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const testimonialCards = document.querySelectorAll('.testimonial-card');
+        
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                button.classList.add('active');
+                
+                const filter = button.getAttribute('data-filter');
+                
+                testimonialCards.forEach(card => {
+                    const category = card.getAttribute('data-category');
+                    
+                    if (filter === 'all' || category === filter) {
+                        card.style.display = 'block';
+                        card.style.animation = 'fadeIn 0.5s ease-in-out';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Add CSS animation for filter effects
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes fadeIn {
+                from { opacity: 0; transform: translateY(20px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+            
+            .filter-btn.active {
+                background: var(--neon-cyan);
+                color: var(--primary-dark);
+                border-color: var(--neon-cyan);
+            }
+        `;
+        document.head.appendChild(style);
+        
+        // Add hover effects to video testimonials
+        document.querySelectorAll('.aspect-video').forEach(video => {
+            video.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.05)';
+                this.style.transition = 'transform 0.3s ease';
+            });
+            
+            video.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+    
+</body>
+</html>

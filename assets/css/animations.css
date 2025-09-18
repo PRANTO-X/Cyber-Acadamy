@@ -1,0 +1,295 @@
+/* Animation System - Re-triggers on every scroll */
+
+/* Animation States */
+[data-animate] {
+  opacity: 0;
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-animate].animated {
+  opacity: 1;
+}
+
+/* Fade In */
+[data-animate="fade-in"] {
+  opacity: 0;
+}
+
+[data-animate="fade-in"].animated {
+  opacity: 1;
+}
+
+/* Fade Up */
+[data-animate="fade-up"] {
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+[data-animate="fade-up"].animated {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Fade Left */
+[data-animate="fade-left"] {
+  opacity: 0;
+  transform: translateX(50px);
+}
+
+[data-animate="fade-left"].animated {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Fade Right */
+[data-animate="fade-right"] {
+  opacity: 0;
+  transform: translateX(-50px);
+}
+
+[data-animate="fade-right"].animated {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Zoom In */
+[data-animate="zoom-in"] {
+  opacity: 0;
+  transform: scale(0.8);
+}
+
+[data-animate="zoom-in"].animated {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Zoom Out */
+[data-animate="zoom-out"] {
+  opacity: 0;
+  transform: scale(1.2);
+}
+
+[data-animate="zoom-out"].animated {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Blur In */
+[data-animate="blur-in"] {
+  opacity: 0;
+  filter: blur(10px);
+}
+
+[data-animate="blur-in"].animated {
+  opacity: 1;
+  filter: blur(0px);
+}
+
+/* Slide Down */
+[data-animate="slide-down"] {
+  opacity: 0;
+  transform: translateY(-100%);
+}
+
+[data-animate="slide-down"].animated {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Flip In X */
+[data-animate="flip-x"] {
+  opacity: 0;
+  transform: rotateX(-90deg);
+  transform-origin: center center;
+}
+
+[data-animate="flip-x"].animated {
+  opacity: 1;
+  transform: rotateX(0deg);
+}
+
+/* Rotate In */
+[data-animate="rotate-in"] {
+  opacity: 0;
+  transform: rotate(-180deg) scale(0.5);
+}
+
+[data-animate="rotate-in"].animated {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+}
+
+/* Stagger Effect (for child elements) */
+[data-animate="stagger"] > * {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-animate="stagger"].animated > * {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+[data-animate="stagger"].animated > *:nth-child(1) { transition-delay: 0.1s; }
+[data-animate="stagger"].animated > *:nth-child(2) { transition-delay: 0.2s; }
+[data-animate="stagger"].animated > *:nth-child(3) { transition-delay: 0.3s; }
+[data-animate="stagger"].animated > *:nth-child(4) { transition-delay: 0.4s; }
+[data-animate="stagger"].animated > *:nth-child(5) { transition-delay: 0.5s; }
+[data-animate="stagger"].animated > *:nth-child(6) { transition-delay: 0.6s; }
+
+/* Glitch Effect */
+[data-animate="glitch"], [data-animate="glitch-text"] {
+  position: relative;
+  opacity: 0;
+}
+
+[data-animate="glitch"].animated, [data-animate="glitch-text"].animated {
+  opacity: 1;
+  animation: glitchEffect 0.5s ease-out;
+}
+
+@keyframes glitchEffect {
+  0% {
+    transform: translate(0);
+  }
+  20% {
+    transform: translate(-2px, 2px);
+  }
+  40% {
+    transform: translate(-2px, -2px);
+  }
+  60% {
+    transform: translate(2px, 2px);
+  }
+  80% {
+    transform: translate(2px, -2px);
+  }
+  100% {
+    transform: translate(0);
+  }
+}
+
+/* Neon Pulse */
+[data-animate="neon-pulse"] {
+  opacity: 0;
+}
+
+[data-animate="neon-pulse"].animated {
+  opacity: 1;
+  animation: neonPulseEffect 1s ease-out;
+}
+
+@keyframes neonPulseEffect {
+  0% {
+    box-shadow: 0 0 5px var(--neon-cyan);
+  }
+  50% {
+    box-shadow: 0 0 20px var(--neon-cyan), 0 0 40px var(--neon-cyan);
+  }
+  100% {
+    box-shadow: 0 0 5px var(--neon-cyan);
+  }
+}
+
+/* Matrix Rain Effect */
+[data-animate="matrix"] {
+  position: relative;
+  opacity: 0;
+  overflow: hidden;
+}
+
+[data-animate="matrix"].animated {
+  opacity: 1;
+}
+
+[data-animate="matrix"].animated::before {
+  content: '';
+  position: absolute;
+  top: -100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    var(--neon-green) 50%,
+    transparent 100%
+  );
+  animation: matrixRain 2s ease-out;
+}
+
+@keyframes matrixRain {
+  0% {
+    top: -100%;
+  }
+  100% {
+    top: 100%;
+  }
+}
+
+/* Circuit Trace */
+[data-animate="circuit-trace"] {
+  position: relative;
+  opacity: 0;
+}
+
+[data-animate="circuit-trace"].animated {
+  opacity: 1;
+}
+
+[data-animate="circuit-trace"].animated::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--neon-cyan), transparent);
+  animation: circuitTrace 1.5s ease-out;
+}
+
+@keyframes circuitTrace {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Custom Timing Functions */
+.ease-cyber {
+  transition-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.ease-bounce {
+  transition-timing-function: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.ease-glitch {
+  transition-timing-function: cubic-bezier(0.23, 1, 0.320, 1);
+}
+
+/* Responsive Animation Adjustments */
+@media (max-width: 768px) {
+  [data-animate] {
+    transition-duration: 0.5s;
+  }
+  
+  [data-animate="fade-up"] {
+    transform: translateY(30px);
+  }
+  
+  [data-animate="stagger"].animated > * {
+    transform: translateY(20px);
+  }
+}
+
+/* Reduced Motion Override */
+@media (prefers-reduced-motion: reduce) {
+  [data-animate], [data-animate] * {
+    transition-duration: 0.1s !important;
+    animation-duration: 0.1s !important;
+  }
+}
