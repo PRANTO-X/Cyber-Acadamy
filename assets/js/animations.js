@@ -109,12 +109,13 @@ class CyberAnimations {
   }
 
   glitchText(element) {
+    const originalHTML = element.innerHTML;
     const originalText = element.textContent;
     const chars = '!<>-_\\/[]{}—=+*^?#________';
     
     let iterations = 0;
     const glitchInterval = setInterval(() => {
-      element.textContent = originalText
+      const glitchedText = originalText
         .split("")
         .map((letter, index) => {
           if (index < iterations) {
@@ -124,9 +125,12 @@ class CyberAnimations {
         })
         .join("");
       
+      // Apply glitch effect while preserving styling
       if (iterations >= originalText.length) {
         clearInterval(glitchInterval);
-        element.textContent = originalText;
+        element.innerHTML = originalHTML;
+      } else {
+        element.textContent = glitchedText;
       }
       
       iterations += 1 / 3;
